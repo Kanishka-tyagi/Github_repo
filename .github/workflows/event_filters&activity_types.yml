@@ -9,4 +9,4 @@ jobs:
     echo:
         runs-on: ubuntu-latest
         steps:
-            - run: echo "Running whenver a PR is opened AND the base brnach is main"
+            - run: echo "PR workflow is working!"
